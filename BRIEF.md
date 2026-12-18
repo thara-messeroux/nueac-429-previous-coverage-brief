@@ -71,7 +71,7 @@ I checked whether other activities could affect this test. "none" means the chec
 | Aspect at `previous-coverage` | Of the four registered activities, only `previous-coverage-recommendations` uses this placement. It holds Content, not Presentation. No open PR adds a Presentation activity here | none | 2026-12-18 |
 | Location `previous-coverage--presentation` | No registered activity generates this location. I'll check Target's own activity list during the build | none found | 2026-12-18 |
 | Nested placement | Not a new case. The placement is already registered | none | 2026-12-18 |
-| Page, outside the framework | I can't see which parts of the page Target's other live activities change. The reviewers will confirm | none found | 2026-12-18 |
+| Page, outside the framework | I'll check Target's live activities for this page before launch | none found | 2026-12-18 |
 
 **Other aspects of this placement:** `previous-coverage-recommendations`, A/B Test activity 352518, holds Content. It chooses the related story. Our test changes how that story looks.
 
@@ -80,7 +80,7 @@ That test reaches its eight-week stop on 2026-12-18. We'll launch after it ends,
 ## Measurement
 
 - **measurement**: `Measurement::ScrollIntoView`
-- **why**: the block starts at the same point in both Experiences. We can fairly compare readers who reach it. The earlier test on this block, activity 352518, counts readers the same way. Our baseline comes from that test.
+- **why**: the block starts at the same point in both Experiences. We can fairly compare readers who reach it. The current test on this block, activity 352518, counts readers the same way. Our baseline comes from that test.
 
 ## Experiences
 
@@ -99,7 +99,7 @@ Target IDs for each look: `experience.id` 0, 1.
 
 - **metric**: `Metric::Click`. We count a click on the block's link, once per reader.
 - **Primary**: the percentage of readers who reached the block and clicked through to the related story. This is the deciding metric.
-- **Read with it**: clicks as a percentage of everyone who opened those stories. **not available** in Target, which only counts readers who reached the block. I'll ask the reviewers whether Parse.ly has this data.
+- **Read with it**: clicks as a percentage of everyone who opened those stories. **not available** in Target, which only counts readers who reached the block. I'll check whether Parse.ly has this data before launch.
 - **Secondary**: Time on Site; Page Views per visit
 - **Guardrails**: each week, we'll check for an even split between Experiences (50/50, chi-square p > 0.01). An editor will check that both looks display correctly and each photo matches its story.
 - **Reporting audiences**: phones and desktop, separately and together. The layouts differ, so results may differ too.
@@ -147,7 +147,7 @@ We'll split readers 50 / 50 between the two Experiences. Returning readers see t
 | 2026-12-18 | Alex | The photo must change when a Content activity swaps the story | We'll build it in the test's PR and check it on a real story. Raised on PR 1062 | Collisions |
 | 2026-12-18 | Marin | Two tests on one block could affect each other's results | We'll launch after activity 352518 ends. Raised on PR 1062 | Collisions |
 | 2026-12-18 | Thara | Should the target use the measured floor of 1,084 readers a day? | I'd keep 38%, since it's the only count pulled this week. Open until reviewers agree | |
-| 2026-12-18 | Thara | Can we also report clicks against everyone who opened the story? | I'd ask the reviewers whether Parse.ly has this data and report it alongside. Open until reviewers agree | |
+| 2026-12-18 | Thara | Can we also report clicks against everyone who opened the story? | I'd check whether Parse.ly has this data and report it alongside. Open until reviewers agree | |
 | 2026-12-18 | Thara | What if the test ends without a verdict? | I'd keep today's text line. Open until reviewers agree | |
 
 **Approved as solid by:** not yet approved.
