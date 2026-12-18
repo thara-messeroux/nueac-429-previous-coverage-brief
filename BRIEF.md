@@ -80,7 +80,7 @@ That test reaches its eight-week stop on 2026-12-18. We'll launch after it ends,
 ## Measurement
 
 - **measurement**: `Measurement::ScrollIntoView`
-- **why**: the block starts at the same point in both Experiences. We can fairly compare readers who reach it.
+- **why**: the block starts at the same point in both Experiences. We can fairly compare readers who reach it. Marin's test on this block, activity 352518, counts readers the same way. Our baseline comes from that test.
 
 ## Experiences
 
