@@ -136,7 +136,7 @@ We'll split readers 50 / 50 between the two Experiences. Returning readers see t
 5. **Three things change at once.** The photo, the headline size and the label. We won't know which one mattered.
 6. **The reader count is a floor.** The count covers new stories only. Older stories will add readers, making smaller changes easier to prove. The photo rule leaves out about 2% of stories, which doesn't move the 38% target. We won't lower the target after launch.
 7. **Phones and desktop may disagree.** We'll look at each separately.
-8. **Headlines are never cut.** A long headline wraps and the photo grows to match it. On the narrowest phones, a 93-character headline runs five lines.
+8. **Headlines are never cut.** A long headline wraps. The photo grows with it, up to a square and no further. On the narrowest phones, a 93-character headline runs five lines.
 
 ## Review log
 
